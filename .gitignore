@@ -1,11 +1,7 @@
-node_modules/
-dist/
-.wrangler/
-.turbo/
-.dev.vars
+.venv/
+__pycache__/
+*.pyc
 .env
-.DS_Store
-.astro/
+data/
 test-results/
-playwright-report/
-ESCOPO.md
+*.log

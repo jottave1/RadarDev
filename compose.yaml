@@ -1,0 +1,12 @@
+services:
+  radardev:
+    build: .
+    ports: ["127.0.0.1:8101:8101"]
+    volumes: ["radar-data:/app/data"]
+    environment:
+      HOST: 0.0.0.0
+      PUBLIC_URL: http://localhost:8101
+      DEMO_MODE: "1"
+    restart: unless-stopped
+volumes:
+  radar-data:
